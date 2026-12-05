@@ -1,0 +1,101 @@
+:root {
+    --color-texto:#000000;
+    --color-texto-white:#ffffff;
+    --color-secundario:#096ab9b9;
+    --color-rojo:#881818;
+    --color-oscuro:#24246b;
+    --color-blanco:#ffffffe1;
+    --color-naranja:#ee961280;
+    --fuente-cursiva: "Edu NSW ACT Hand Cursive", cursive;
+    --fuente-principal:var(--fuente-principal);
+    --fuente-secundaria: var(--fuente secundaria);
+}
+
+h1{font-size: 4rem;
+    color:var(--color-texto);
+    font-family:var(--fuente-cursiva);
+
+}
+h2{font-size:2.8rem;
+
+}
+h3{font-size:small;
+
+}
+p{font-size:1.4rem;
+    color:var(--color-texto);
+}
+body{background-color: var(--color-oscuro);
+
+}
+header{
+    font-size: 1.3rem;
+
+
+}
+a:hover{
+color:var(--color-secundario);
+
+
+}
+.logo{border-radius:50%;
+    max-width:100%;
+    max-height:100%;
+    height:50px;
+    width:50px;
+}
+main{background-color:var(--color-secundario);
+    text-align:center;
+
+
+
+}
+.hero {
+    padding-block:3rem;
+    justify-items:center;
+    margin:0 auto;
+    background: linear-gradient(var(--color-blanco), var(--color-secundario));
+
+
+}
+.cards {
+margin-block-end: 2rem;
+
+
+}
+.formulario{
+    background-color:var(--color-blanco);
+        padding-block:8rem; 
+
+}
+
+form{
+    background-color:var(--color-naranja);
+    max-height: 50%;
+    max-width:50%;
+    margin: 0 auto;
+    color:var(--color-quinto);
+    font-size:1.3rem;
+    font-family:var(--fuente-principal);
+    font-weight:700;
+    align-items:center;
+    text-align:left;
+    display:grid;
+    grid-auto-columns:auto;
+}
+.boton-form{
+    color: #881818;
+    border-radius: 10%;
+    background-color: var(--color-blanco);
+    font-family: var(--fuente-cursiva);
+}
+footer{ 
+        background: linear-gradient(var(--color-blanco), var(--color-secundario));
+
+    text-align:center;
+}
+footer a{
+    color:var(--color-texto);
+    text-decoration:none;
+
+}
